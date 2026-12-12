@@ -1,5 +1,7 @@
 # Staff Engineer: Leadership Beyond the Management Track  - 中文翻译
 
+> **2026 延伸閱讀**　[lycfyi 的中文譯本](https://github.com/lycfyi/staff-engineer-leadership-beyond-the-management-tr)由劉宇成翻譯自 Will Larson 原著。本分支另增七篇繁體中文筆記，從[影響力範圍](influence-scope-map-20260202.md)、[技術策略](technical-strategy-portfolio-20260202.md)到[向高層溝通](executive-communication-narratives-20260202.md)。[完整目錄](SUMMARY.md)將延伸閱讀與原書章節分開列出。
+
 ## Staff Engineer: Leadership Beyond the Management Track
 
 ### 《高级工程师：管理路线以外的技术领导力》
