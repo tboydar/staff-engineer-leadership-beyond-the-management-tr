@@ -2,6 +2,19 @@
 
 > **2026 延伸閱讀**　[lycfyi 的中文譯本](https://github.com/lycfyi/staff-engineer-leadership-beyond-the-management-tr)由劉宇成翻譯自 Will Larson 原著。本分支另增七篇繁體中文筆記，從[影響力範圍](influence-scope-map-20260202.md)、[技術策略](technical-strategy-portfolio-20260202.md)到[向高層溝通](executive-communication-narratives-20260202.md)。[完整目錄](SUMMARY.md)將延伸閱讀與原書章節分開列出。
 
+## 本分支繁中讀書題｜同一次資料遷移，誰需要做什麼決定？
+
+先讀 Will Larson 的[四種 Staff 工程師角色原型](https://staffeng.com/guides/staff-archetypes/)或[本書中譯章節](gai-shu/staff-gong-cheng-shi-fen-lei.md)。假設三個團隊共用的報表資料庫即將遷移，同一個問題可以從四種角度切入。
+
+| 角色 | 要釐清的問題 | 可留下的決策依據 |
+| --- | --- | --- |
+| Tech Lead | 團隊先搬哪張報表？ | 報表相依順序與每一步的驗收條件 |
+| Architect | 三個團隊如何維持欄位定義一致？ | 新舊欄位對照表與相容期限 |
+| Solver | 為何月底總額偶爾差一筆？ | 能重現差異的最小資料集與比對結果 |
+| Right Hand | 兩個部門爭用同一個切換時段，主管要裁決什麼？ | 各方案的營運影響、授權範圍與待決事項 |
+
+再用[影響力範圍地圖](influence-scope-map-20260202.md)回顧最近一次協作，圈出你實際影響的團隊、決策持續多久，以及誰承擔風險。這四個例子可同時出現在一個專案裡。
+
 ## Staff Engineer: Leadership Beyond the Management Track
 
 ### 《高级工程师：管理路线以外的技术领导力》
